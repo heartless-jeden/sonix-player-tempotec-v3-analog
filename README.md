@@ -1,3 +1,7 @@
+This is a small, pretty much scalpel cut change introduced to a Sonix Player port to TempoTec V3 made by givemegitpls, which fixes the file sorting.
+The README below comes from their project.
+
+
 # Sonix Player for the TempoTec V3 Analog
 
 A port of [Sonix Player](https://github.com/Tartarus6/sonix-player) by
